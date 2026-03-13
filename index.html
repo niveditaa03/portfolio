@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivedita S | Data Analyst Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0a192f', // Main dark background
+                            light: '#112240',   // Card backgrounds
+                            border: '#233554'   // Subtle borders
+                        },
+                        mint: {
+                            DEFAULT: '#6ee7b7', // Vibrant mint
+                            dark: '#059669',
+                            glow: 'rgba(110, 231, 183, 0.1)' // Soft mint background for tags
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar matched to the dark navy theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #0a192f;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #233554;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6ee7b7;
+        }
+    </style>
+</head>
+
+<body class="bg-navy text-slate-300 font-sans antialiased selection:bg-mint selection:text-navy">
+
+    <nav
+        class="fixed w-full bg-navy/90 backdrop-blur-md shadow-sm border-b border-navy-border z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold text-white tracking-tight">nivi<span
+                            class="text-mint">.</span></a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-slate-300 hover:text-mint font-medium transition-colors">About</a>
+                    <a href="#skills" class="text-slate-300 hover:text-mint font-medium transition-colors">Skills</a>
+                    <a href="#projects"
+                        class="text-slate-300 hover:text-mint font-medium transition-colors">Projects</a>
+                    <a href="#experience"
+                        class="text-slate-300 hover:text-mint font-medium transition-colors">Experience</a>
+                    <a href="#contact" class="text-slate-300 hover:text-mint font-medium transition-colors">Contact</a>
+                    <a href="Nivedita_Resume.pdf" download="Nivedita_Resume.pdf"
+                        class="px-4 py-2 bg-mint/10 border border-mint text-mint font-medium rounded-lg text-sm hover:bg-mint/20 transition-colors flex items-center gap-2">
+                        <i class="fas fa-file-pdf"></i> Resume
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-mint focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-light border-t border-navy-border">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about"
+                    class="block px-3 py-2 text-slate-300 font-medium hover:bg-navy-border hover:text-mint rounded-md">About</a>
+                <a href="#skills"
+                    class="block px-3 py-2 text-slate-300 font-medium hover:bg-navy-border hover:text-mint rounded-md">Skills</a>
+                <a href="#projects"
+                    class="block px-3 py-2 text-slate-300 font-medium hover:bg-navy-border hover:text-mint rounded-md">Projects</a>
+                <a href="#experience"
+                    class="block px-3 py-2 text-slate-300 font-medium hover:bg-navy-border hover:text-mint rounded-md">Experience</a>
+                <a href="#contact"
+                    class="block px-3 py-2 text-slate-300 font-medium hover:bg-navy-border hover:text-mint rounded-md">Contact</a>
+                <a href="Nivedita_Resume.pdf" download="Nivedita_Resume.pdf"
+                    class="block px-3 py-2 text-mint font-medium hover:bg-navy-border rounded-md flex items-center gap-2">
+                    <i class="fas fa-file-pdf"></i> Download Resume
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home"
+        class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-12">
+        <div class="flex-1 text-center md:text-left">
+            <p class="text-mint font-semibold tracking-wide uppercase mb-2">Masters of Computer Applications</p>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">
+                Hi, I'm <span class="text-mint">Nivedita S</span>
+            </h1>
+            <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto md:mx-0 leading-relaxed">
+                A motivated MCA student with a strong interest in Data Analysis and Business Intelligence. I transform
+                raw data into actionable insights using Python, SQL, and Power BI.
+            </p>
+        </div>
+
+        <div class="flex-shrink-0 relative">
+            <img src="nivi_pic.jpeg" alt="Nivedita S"
+                class="w-48 h-48 md:w-72 md:h-72 object-cover border-4 border-mint/50 rounded-full shadow-[0_0_30px_rgba(110,231,183,0.3)] relative z-10">
+            <div class="absolute inset-0 bg-mint rounded-full scale-110 blur-2xl opacity-10 -z-0"></div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-navy border-y border-navy-border">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 rounded-full bg-mint/10 flex items-center justify-center text-mint border border-mint/20">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-white">About Me</h2>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        I am an analytical thinker aiming to build a long-term career as a Data Analyst. I have
+                        foundational knowledge in Python, SQL, Excel, and data visualization tools, combined with a
+                        passion for problem-solving.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-navy-light p-4 rounded-lg border border-navy-border">
+                            <i class="fas fa-calendar-alt text-mint mb-2 block"></i>
+                            <span class="text-sm text-slate-500 block">Date of Birth</span>
+                            <span class="font-medium text-slate-200">June 3, 2004</span>
+                        </div>
+                        <div class="bg-navy-light p-4 rounded-lg border border-navy-border">
+                            <i class="fas fa-language text-mint mb-2 block"></i>
+                            <span class="text-sm text-slate-500 block">Languages</span>
+                            <span class="font-medium text-slate-200">English, Tamil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex items-center gap-3 mb-8">
+                        <div
+                            class="w-10 h-10 rounded-full bg-mint/10 flex items-center justify-center text-mint border border-mint/20">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h2 class="text-3xl font-bold text-white">Education</h2>
+                    </div>
+
+                    <div
+                        class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-navy-border before:to-transparent">
+
+                        <div
+                            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div
+                                class="flex items-center justify-center w-10 h-10 rounded-full border border-navy-border bg-navy-light group-[.is-active]:bg-mint group-[.is-active]:text-navy text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors">
+                                <i class="fas fa-laptop-code text-sm"></i>
+                            </div>
+                            <div
+                                class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-navy-light p-4 rounded-xl border border-navy-border shadow-sm group-hover:border-mint/50 transition-colors">
+                                <div class="flex items-center justify-between space-x-2 mb-1">
+                                    <div class="font-bold text-white">B.Sc Computer Science</div>
+                                    <time class="text-xs font-medium text-mint">2022 - 2025</time>
+                                </div>
+                                <div class="text-sm text-slate-400">Sona College</div>
+                                <div class="text-sm font-medium text-mint mt-1">CGPA: 7.3</div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                            <div
+                                class="flex items-center justify-center w-10 h-10 rounded-full border border-navy-border bg-navy-light text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fas fa-school text-sm"></i>
+                            </div>
+                            <div
+                                class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-navy-light p-4 rounded-xl border border-navy-border shadow-sm group-hover:border-mint/50 transition-colors">
+                                <div class="flex items-center justify-between space-x-2 mb-1">
+                                    <div class="font-bold text-white">HSC</div>
+                                    <time class="text-xs font-medium text-slate-500">2021 - 2022</time>
+                                </div>
+                                <div class="text-sm text-slate-400">Seventh Day Adventist</div>
+                                <div class="text-sm font-medium text-slate-300 mt-1">Score: 70.33%</div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                            <div
+                                class="flex items-center justify-center w-10 h-10 rounded-full border border-navy-border bg-navy-light text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fas fa-book text-sm"></i>
+                            </div>
+                            <div
+                                class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-navy-light p-4 rounded-xl border border-navy-border shadow-sm group-hover:border-mint/50 transition-colors">
+                                <div class="flex items-center justify-between space-x-2 mb-1">
+                                    <div class="font-bold text-white">SSLC</div>
+                                    <time class="text-xs font-medium text-slate-500">2019 - 2020</time>
+                                </div>
+                                <div class="text-sm text-slate-400">Seventh Day Adventist</div>
+                                <div class="text-sm font-medium text-slate-300 mt-1">Score: 69.6%</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-[#071324]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Toolkit & Expertise</h2>
+                <p class="text-slate-400">Technologies and interpersonal skills I bring to the table.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div
+                    class="bg-navy-light p-8 rounded-2xl border border-navy-border shadow-sm hover:border-mint/30 transition-colors">
+                    <h3 class="text-xl font-semibold text-white mb-6 flex items-center gap-2">
+                        <i class="fas fa-code text-mint"></i> Technical Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">Python</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">Power
+                            BI</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">MS
+                            Excel</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">SQL
+                            (Basic)</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">Statistics
+                            (Basic)</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">OpenCV</span>
+                        <span
+                            class="px-4 py-2 bg-mint/10 text-mint border border-mint/20 rounded-full font-medium text-sm">Data
+                            Visualization</span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-navy-light p-8 rounded-2xl border border-navy-border shadow-sm hover:border-mint/30 transition-colors">
+                    <h3 class="text-xl font-semibold text-white mb-6 flex items-center gap-2">
+                        <i class="fas fa-users-cog text-mint"></i> Soft Skills & Interests
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Analytical
+                            Thinking</span>
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Problem-Solving</span>
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Effective
+                            Communication</span>
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Leadership</span>
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Teamwork</span>
+                        <span
+                            class="px-4 py-2 bg-white/5 text-slate-300 border border-white/10 rounded-full font-medium text-sm">Mentoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-navy">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Featured Projects</h2>
+                <p class="text-slate-400">Hands-on experience with real-world data and computer vision applications.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div
+                    class="group border border-navy-border rounded-2xl p-6 hover:shadow-[0_0_20px_rgba(110,231,183,0.1)] hover:border-mint transition-all duration-300 bg-navy-light cursor-pointer relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-mint text-navy text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        Computer Vision</div>
+                    <div
+                        class="w-12 h-12 bg-mint/10 border border-mint/20 rounded-xl flex items-center justify-center text-mint mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-image text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Cartoonifying an Image</h3>
+                    <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+                        Developed a Python script using OpenCV to transform standard photographs into cartoon-style
+                        images. Implemented techniques including edge detection, spatial smoothing, and color
+                        quantization.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">Python</span>
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">OpenCV</span>
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">Image
+                            Processing</span>
+                    </div>
+                </div>
+
+                <div
+                    class="group border border-navy-border rounded-2xl p-6 hover:shadow-[0_0_20px_rgba(110,231,183,0.1)] hover:border-mint transition-all duration-300 bg-navy-light cursor-pointer relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 bg-[#0ea5e9] text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        Data Analysis</div>
+                    <div
+                        class="w-12 h-12 bg-mint/10 border border-mint/20 rounded-xl flex items-center justify-center text-mint mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-chart-pie text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Data Viz Dashboard</h3>
+                    <p class="text-slate-400 mb-6 text-sm leading-relaxed">
+                        Designed and developed an interactive dashboard using Power BI and Excel. Cleaned and formatted
+                        raw real-world datasets, utilized DAX queries, and created visualizations to highlight key
+                        business metrics.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">Power
+                            BI</span>
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">Excel</span>
+                        <span
+                            class="text-xs font-semibold px-2 py-1 bg-white/5 border border-white/10 text-slate-300 rounded">DAX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-[#071324] border-t border-navy-border">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-white mb-10 text-center">Internships & Certifications</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div
+                    class="bg-navy-light p-6 rounded-xl border border-navy-border hover:border-mint/30 transition-colors flex gap-4 items-start shadow-sm">
+                    <div
+                        class="w-12 h-12 bg-mint/10 border border-mint/20 rounded-full flex items-center justify-center text-mint shrink-0">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div>
+                        <div class="inline-block px-2 py-1 bg-mint/20 text-mint text-xs font-bold rounded mb-2">
+                            Virtual Internship</div>
+                        <h3 class="text-lg font-bold text-white">Data Analyst Intern</h3>
+                        <p class="text-slate-400 font-medium text-sm mb-2">Logan Soft-Tech</p>
+                        <p class="text-slate-400 text-sm">
+                            Gained practical experience in data cleaning, exploratory data analysis, and building visual
+                            reports to support decision-making processes.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-navy-light p-6 rounded-xl border border-navy-border hover:border-mint/30 transition-colors flex gap-4 items-start shadow-sm">
+                    <div
+                        class="w-12 h-12 bg-mint/10 border border-mint/20 rounded-full flex items-center justify-center text-mint shrink-0">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div>
+                        <div class="inline-block px-2 py-1 bg-mint/20 text-mint text-xs font-bold rounded mb-2">
+                            Certification</div>
+                        <h3 class="text-lg font-bold text-white">Core Python</h3>
+                        <p class="text-slate-400 font-medium text-sm mb-2">Apollo Computer Education Ltd</p>
+                        <p class="text-slate-500 text-sm mb-1"><i class="far fa-calendar-alt"></i> Completed: July 2025
+                        </p>
+                        <p class="text-slate-400 text-sm">
+                            Offline foundational training covering core Python programming, data structures, and
+                            fundamental logic building.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-navy text-white relative overflow-hidden">
+        <div
+            class="absolute top-0 right-0 w-64 h-64 bg-mint rounded-full blur-[100px] opacity-10 -translate-y-1/2 translate-x-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-64 h-64 bg-mint rounded-full blur-[100px] opacity-10 translate-y-1/2 -translate-x-1/2">
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 gap-16">
+
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Let's build something <span
+                            class="text-mint">data-driven.</span></h2>
+                    <p class="text-slate-400 mb-10 text-lg max-w-2xl md:mx-0 mx-auto">
+                        I am currently seeking entry-level roles or internships in Data Analysis and Business
+                        Intelligence. Feel free to reach out if you have an opportunity!
+                    </p>
+
+                    <div class="space-y-6 flex flex-col items-center md:items-start">
+                        <div class="flex items-center gap-4 group">
+                            <div
+                                class="w-12 h-12 bg-navy-light border border-navy-border rounded-full flex items-center justify-center text-mint group-hover:bg-mint group-hover:text-navy transition-colors">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm text-slate-500">Email Me At</p>
+                                <a href="mailto:niveditakumar2004@gmail.com"
+                                    class="text-lg font-medium text-slate-300 hover:text-mint transition-colors">niveditakumar2004@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 group">
+                            <div
+                                class="w-12 h-12 bg-navy-light border border-navy-border rounded-full flex items-center justify-center text-mint group-hover:bg-[#0a66c2] group-hover:text-white transition-colors">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm text-slate-500">Connect Professionally</p>
+                                <a href="https://linkedin.com/in/nivedita-s-890012255" target="_blank"
+                                    class="text-lg font-medium text-slate-300 hover:text-mint transition-colors">linkedin.com/in/nivedita-s</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 group">
+                            <div
+                                class="w-12 h-12 bg-navy-light border border-navy-border rounded-full flex items-center justify-center text-mint group-hover:bg-white group-hover:text-navy transition-colors">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="text-left">
+                                <p class="text-sm text-slate-500">View My Code</p>
+                                <a href="https://github.com/nivedita03" target="_blank"
+                                    class="text-lg font-medium text-slate-300 hover:text-mint transition-colors">github.com/nivedita03</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#040d1a] border-t border-navy-border py-8 text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p class="text-slate-500 text-sm">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Nivedita S. All rights reserved. <br>
+                <span class="text-xs mt-2 block opacity-70">Built with Semantic HTML & Tailwind CSS</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
